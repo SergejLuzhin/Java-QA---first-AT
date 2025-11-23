@@ -12,7 +12,9 @@ public class BaseTests {
 
     @BeforeEach
     public void before() {
-        System.setProperty("webdriver.chrome.driver", "C:\\Files\\WebDrivers\\chromedriver.exe");
+        //System.setProperty("webdriver.chrome.driver", "C:\\Files\\WebDrivers\\chromedriver.exe");
+        System.setProperty("webdriver.chrome.driver", "/Users/sergeyluzhin/Documents/Intellij IDEA/Java QA/WebDrivers/chromedriver");
+
         System.setProperty("webdriver.chrome.silentOutput", "true");
 
         //System.setProperty("webdriver.chrome.driver","C:\\tmp\\chromedriver.exe");
